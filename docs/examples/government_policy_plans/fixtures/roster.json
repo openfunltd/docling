@@ -1,0 +1,320 @@
+{
+  "central": [
+    {
+      "agency": "行政院",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "行政院公共工程委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "內政部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "外交部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國防部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "財政部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "教育部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "法務部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "經濟部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "交通部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "勞動部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "農業部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "衛生福利部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "環境部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "文化部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "數位發展部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "運動部",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國家發展委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國家科學及技術委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "大陸委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "金融監督管理委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "海洋委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "僑務委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國軍退除役官兵輔導委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "原住民族委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "客家委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "行政院主計總處",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "行政院人事行政總處",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "中央銀行",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國立故宮博物院",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "中央選舉委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "公平交易委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "國家通訊傳播委員會",
+      "yuan": "行政院"
+    },
+    {
+      "agency": "立法院",
+      "yuan": "立法院"
+    },
+    {
+      "agency": "司法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "法官學院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "臺北高等行政法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "臺中高等行政法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "高雄高等行政法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "最高行政法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "最高法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "臺灣高等法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "福建高等法院金門分院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "懲戒法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "智慧財產及商業法院",
+      "yuan": "司法院"
+    },
+    {
+      "agency": "考試院",
+      "yuan": "考試院"
+    },
+    {
+      "agency": "考選部",
+      "yuan": "考試院"
+    },
+    {
+      "agency": "銓敘部",
+      "yuan": "考試院"
+    },
+    {
+      "agency": "公務人員保障暨培訓委員會",
+      "yuan": "考試院"
+    },
+    {
+      "agency": "監察院",
+      "yuan": "監察院"
+    },
+    {
+      "agency": "審計部",
+      "yuan": "監察院"
+    }
+  ],
+  "counties": [
+    {
+      "county": "臺北市",
+      "update_entry": "https://data.taipei/dataset/detail?id=da295d04-5b84-4f32-b793-6bb29178653b",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "新北市",
+      "update_entry": "https://www.rde.ntpc.gov.tw/home.jsp?id=703cd03eb5e556a0",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "桃園市",
+      "update_entry": "https://opendata.tycg.gov.tw/datalist/2f90004f-27f9-4596-a517-c9d4cef1183e",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "臺中市",
+      "update_entry": "https://www.taichung.gov.tw/2211421/Lpsimplelist",
+      "scope": "只測一冊；其他分冊未轉"
+    },
+    {
+      "county": "臺南市",
+      "update_entry": "https://www.tainan.gov.tw/News.aspx?n=4971&sms=13726",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "高雄市",
+      "update_entry": "https://rdec.kcg.gov.tw/cp.aspx?n=4C6C20CC5CB18A7E",
+      "scope": "只測一冊；其他分冊未轉"
+    },
+    {
+      "county": "基隆市",
+      "update_entry": "https://www.klcg.gov.tw/tw/klcg1/3210.html",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "新竹市",
+      "update_entry": "https://www.hccg.gov.tw/hccg/app/fileDownload/list?id=30520",
+      "scope": "ZIP內23成員均取；各檔抽頁"
+    },
+    {
+      "county": "新竹縣",
+      "update_entry": "https://www.hsinchu.gov.tw/News.aspx?n=140&sms=8597",
+      "scope": "只測一冊；其他分冊未轉"
+    },
+    {
+      "county": "宜蘭縣",
+      "update_entry": "https://www.e-land.gov.tw/cp.aspx?n=9241",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "苗栗縣",
+      "update_entry": "https://www.miaoli.gov.tw/News_photo2.aspx?PageSize=20&n=274&page=1&sms=9458",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "彰化縣",
+      "update_entry": "https://www.chcg.gov.tw/DTO/planning/07other/other01_list.aspx?topsn=328",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "南投縣",
+      "update_entry": "https://www.nantou.gov.tw/big5/bureau/download.php?cid=1086&dptid=376480000au210000",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "雲林縣",
+      "update_entry": "https://planning.yunlin.gov.tw/News.aspx?n=5130&sms=13422",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "嘉義市",
+      "update_entry": "https://it.chiayi.gov.tw/News.aspx?n=4941&sms=12466",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "嘉義縣",
+      "update_entry": "https://www.cyhg.gov.tw/News.aspx?n=1215&sms=12647",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "屏東縣",
+      "update_entry": "https://www.pthg.gov.tw/Cus_PublicInfo_List.aspx?n=30EF733D5002474E&ppsubtype=%E6%96%BD%E6%94%BF%E8%A8%88%E7%95%AB&pptype=9&sms=7EC2EEBE5846FEF9",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "花蓮縣",
+      "update_entry": "https://www.hl.gov.tw/News.aspx?n=34222&sms=26276",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "臺東縣",
+      "update_entry": "https://data.gov.tw/datasets/search?qs=43796",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "澎湖縣",
+      "update_entry": "https://www.penghu.gov.tw/general/home.jsp?id=318",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "金門縣",
+      "update_entry": "https://www.kinmen.gov.tw/News.aspx?n=E970EE38CEF23116&sms=E4648578D797B924",
+      "scope": "優選樣本；歷史未全測"
+    },
+    {
+      "county": "連江縣",
+      "update_entry": "https://www.matsu.gov.tw/chhtml/downloadclass/371030000A/609",
+      "scope": "優選樣本；歷史未全測"
+    }
+  ]
+}

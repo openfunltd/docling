@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks_executed": 1864,
+  "checks": {
+    "conversion_completed": 95,
+    "automatic_source_trace": 95,
+    "pdf_non_table_content_unchanged": 54,
+    "pdf_table_html_spans": 335,
+    "pdf_picture_references": 335,
+    "pdf_automatic_preview": 335,
+    "coordinate_source_inventory": 186,
+    "coordinate_data_used": 186,
+    "generated_local_reference": 83,
+    "native_table_count": 41,
+    "native_source_text_preserved": 41,
+    "native_automatic_preview": 41,
+    "rejected_table_not_modified": 28,
+    "doc_normalized_in_run": 2,
+    "native_asset_bytes": 1,
+    "gold_amount_correct_column": 1,
+    "gold_remarks_correct_column": 1,
+    "gold_all_seven_amounts": 1,
+    "gold_no_background_phantom_columns": 1,
+    "gold_separate_risk_headers": 1,
+    "gold_sparse_layer_not_accepted": 1
+  },
+  "failures": [],
+  "manual_semantic_checks_performed_by_pipeline": false,
+  "all_original_pages_verified": false,
+  "no_llm_or_manual_content_patch": true
+}

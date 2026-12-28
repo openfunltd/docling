@@ -1,0 +1,30 @@
+test_ambiguous_grid_does_not_get_arbitrary_assignment (test_automation.CoordinateTests.test_ambiguous_grid_does_not_get_arbitrary_assignment) ... ok
+test_encoding_and_sparse_checks_do_not_call_a_model (test_automation.CoordinateTests.test_encoding_and_sparse_checks_do_not_call_a_model) ... ok
+test_large_grid_with_numeric_only_layer_is_not_accepted_as_complete (test_automation.CoordinateTests.test_large_grid_with_numeric_only_layer_is_not_accepted_as_complete) ... ok
+test_real_glyph_centers_recover_amount_column_and_ignore_gray_background (test_automation.CoordinateTests.test_real_glyph_centers_recover_amount_column_and_ignore_gray_background) ... ok
+test_rotated_cell_glyphs_are_flagged (test_automation.CoordinateTests.test_rotated_cell_glyphs_are_flagged) ... ok
+test_input_path_cannot_escape_library (test_automation.NativeAndInputTests.test_input_path_cannot_escape_library) ... ok
+test_nested_native_table_text_is_preserved_without_office_or_ai (test_automation.NativeAndInputTests.test_nested_native_table_text_is_preserved_without_office_or_ai) ... ok
+test_wrong_snapshot_hash_is_rejected_before_conversion (test_automation.NativeAndInputTests.test_wrong_snapshot_hash_is_rejected_before_conversion) ... ok
+test_zip_member_bytes_are_checked_independently (test_automation.NativeAndInputTests.test_zip_member_bytes_are_checked_independently) ... ok
+test_source_markdown_links_stay_literal_inside_comparison_panel (test_automation.ReportCompositionTests.test_source_markdown_links_stay_literal_inside_comparison_panel) ... ok
+test_centered_heading_precedes_left_greeting (test_body_guard.GuardTests.test_centered_heading_precedes_left_greeting) ... ok
+test_columns_do_not_become_row_interleaving (test_body_guard.GuardTests.test_columns_do_not_become_row_interleaving) ... ok
+test_decimal_point_uses_font_baseline_not_ink_center (test_body_guard.GuardTests.test_decimal_point_uses_font_baseline_not_ink_center) ... ok
+test_decoded_math_is_not_replaced_by_orig (test_body_guard.GuardTests.test_decoded_math_is_not_replaced_by_orig) ... ok
+test_empty_formula_export_retains_orig_without_mutating_source (test_body_guard.GuardTests.test_empty_formula_export_retains_orig_without_mutating_source) ... ok
+test_export_audit_detects_reverse_order_even_with_same_text_count (test_body_guard.GuardTests.test_export_audit_detects_reverse_order_even_with_same_text_count) ... ok
+test_ledger_duplicate_is_not_a_silent_pass (test_body_guard.GuardTests.test_ledger_duplicate_is_not_a_silent_pass) ... ok
+test_midpage_column_heading_not_promoted_to_top (test_body_guard.GuardTests.test_midpage_column_heading_not_promoted_to_top) ... ok
+test_mixed_financial_amounts_enter_review_without_changing_values (test_body_guard.GuardTests.test_mixed_financial_amounts_enter_review_without_changing_values) ... ok
+test_overhanging_glyph_does_not_move_comma (test_body_guard.GuardTests.test_overhanging_glyph_does_not_move_comma) ... ok
+test_parser_order_is_not_visual_line_order (test_body_guard.GuardTests.test_parser_order_is_not_visual_line_order) ... ok
+test_same_height_columns_are_separate (test_body_guard.GuardTests.test_same_height_columns_are_separate) ... ok
+test_same_row_list_marker_precedes_body_despite_different_ink_tops (test_body_guard.GuardTests.test_same_row_list_marker_precedes_body_despite_different_ink_tops) ... ok
+test_table_only_page_is_not_misreported_as_needing_ocr (test_body_guard.GuardTests.test_table_only_page_is_not_misreported_as_needing_ocr) ... ok
+test_zero_area_spaces_are_not_lost (test_body_guard.GuardTests.test_zero_area_spaces_are_not_lost) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.093s
+
+OK

@@ -1,0 +1,11 @@
+{
+  "cards": 9,
+  "tabButtons": 18,
+  "stateTransitionsChecked": 54,
+  "tabClicks": true,
+  "methodSwitches": true,
+  "restoredSelectionReset": true,
+  "arrowHomeEndKeys": true,
+  "ariaRelationships": true,
+  "browserLayoutTested": false
+}

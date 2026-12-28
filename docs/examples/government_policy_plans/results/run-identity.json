@@ -1,0 +1,189 @@
+{
+  "implementation_hash": "1c7afaaba1bd3845a094277ba4a173284525099f174e05b16a736fa925a0ee99",
+  "python_version": "3.12.8",
+  "platform": "Darwin arm64",
+  "source_manifest_sha256": "e5889e4204b046c53cf642cc85d17ce11f4af0003d00d5f4b8b23a1b8f300be1",
+  "source_ids": [
+    "2944c2eb6f8db720",
+    "dc83a6a3a5c26434",
+    "2604b83abeb2c9f6",
+    "47992143bf0ecdbf",
+    "a314d8b0ae0dde82",
+    "7065acc2d8c8b9e7",
+    "a2ef39e2e98cc382",
+    "fb8f5034e3260511",
+    "add12501a013bf04",
+    "b20afdc8c3c74c4e",
+    "2e5198d1592e4362",
+    "fb65ed3d93b6b7ff",
+    "2dfcca391c301de5",
+    "2b56ad2f6e522a3b",
+    "261ab5eb558a2ace",
+    "bbd5b56acabfb6eb",
+    "3b64d714e6978c15",
+    "f1964da9b4d0994f",
+    "147b8dd65018d8e6",
+    "23113b4ac07f4233",
+    "8d23fb2d4d1832e9",
+    "0a797ea13c7bbcd7",
+    "b3882b7daaaf6412",
+    "2e122eb79577f2df",
+    "5ec65c5e5506b048",
+    "73a005b3394b03e0",
+    "1055d35f914479a2",
+    "aecdbd7cefa35226",
+    "82182ba0f530747a",
+    "81ad4ba4896739d9",
+    "8ffb1a9a48afd74c",
+    "5592e805fca0a85a",
+    "de5cf6eab5eb3c68",
+    "ee5020aa4bcf2d3e",
+    "5a387acfff71c8cb",
+    "051a7a4653f973b9",
+    "a6872644121ae882",
+    "e173d04b162b0bc9",
+    "92995ca6ab5a21e6",
+    "eeba8192abc6f9dc",
+    "65f95932c251e1cd",
+    "dbc38f319949c617",
+    "7e857b3a7f20a0f0",
+    "86805edf2748de97",
+    "35b6ff67f0fe8d01",
+    "53a1894bb462e974",
+    "9d1c1de17da427ea",
+    "52e8ef5ea492e7f1",
+    "198110ecf72311b7",
+    "41114daa41de38d0",
+    "a5c65b6362ca1ec2",
+    "4233a003015be62e",
+    "a1a5b1367045be40",
+    "8ab3d48bfd966535",
+    "ad60035f0ffaaf1a",
+    "16c87c6634c7679b",
+    "3c0e8cdc2c16f298",
+    "be6f2615c6285c0e",
+    "e72bf0eb355176a8",
+    "af240477e17e7074",
+    "cfb6ab85a5a34d32",
+    "a973e7f8ce9df96b",
+    "e1fc80a5c82f974c",
+    "a5cfda86fe0a111c",
+    "efe8cc4c287f8f9e",
+    "8ec748eb7f48da37",
+    "cfb17453921bb9c9",
+    "409cb0acc5cbb987",
+    "d82fc82fbfd6992b",
+    "3cdaf168338d0080",
+    "6bc41a6a0bb24b71",
+    "ae8019e3886a1211",
+    "da6f0cd36321aef9",
+    "81244ab6a077be07",
+    "2518187dc6fefb6c",
+    "8c4d79d272c92a78",
+    "4c98df7ffb1f0847",
+    "545b347b891befd0",
+    "10ed21d06a6647a6",
+    "550a4c47b2b2c89f",
+    "dc493b9fa3b892eb",
+    "6219ee261d42f05c",
+    "b3981809a05f3721",
+    "5ef8c40dc058367c",
+    "1dc2ed68b04cb56d",
+    "7a6231b51a70c2cc",
+    "0dcc54b3cb243bca",
+    "2c126523847897c3",
+    "3ba07a464cdbcdc5",
+    "a904f239135f0259",
+    "58979e15760f7181",
+    "f756db0325437d1f",
+    "5c12a927ca39e460",
+    "616e88daf4cdd49c",
+    "859e519d6b7ddcff"
+  ],
+  "previews": true,
+  "offline": true,
+  "model_files": {
+    "cache_given": true,
+    "repositories": [
+      {
+        "repository": "models--docling-project--docling-layout-heron",
+        "ref": "main",
+        "revision": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+        "files": [
+          {
+            "path": ".gitattributes",
+            "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+          },
+          {
+            "path": "README.md",
+            "sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6"
+          },
+          {
+            "path": "config.json",
+            "sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d"
+          },
+          {
+            "path": "docling_heron_400.png",
+            "sha256": "e7f78610372b32a7938e480d2c7fa1c3037ee170bd82282a5bd026232f6e6f9e"
+          },
+          {
+            "path": "model.safetensors",
+            "sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c"
+          },
+          {
+            "path": "preprocessor_config.json",
+            "sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1"
+          }
+        ]
+      },
+      {
+        "repository": "models--docling-project--docling-models",
+        "ref": "v2.3.0",
+        "revision": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+        "files": [
+          {
+            "path": ".gitattributes",
+            "sha256": "360aba3ff7ce75396f13f0a77925fe9e79997e8d4bac064595ebb00c82700386"
+          },
+          {
+            "path": ".gitignore",
+            "sha256": "b44b404189eaff3631c470946e7350c2e88cead304d332a8ad50325e6f56e95d"
+          },
+          {
+            "path": "README.md",
+            "sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a"
+          },
+          {
+            "path": "config.json",
+            "sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9"
+          },
+          {
+            "path": "model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+            "sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9"
+          },
+          {
+            "path": "model_artifacts/tableformer/accurate/tm_config.json",
+            "sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd"
+          },
+          {
+            "path": "model_artifacts/tableformer/fast/tableformer_fast.safetensors",
+            "sha256": "3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718"
+          },
+          {
+            "path": "model_artifacts/tableformer/fast/tm_config.json",
+            "sha256": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a"
+          }
+        ]
+      }
+    ]
+  },
+  "versions": {
+    "docling": "2.134.0",
+    "docling-core": "2.100.0",
+    "pypdfium2": "5.14.0",
+    "pdfplumber": "0.11.9",
+    "pypdf": "6.21.4",
+    "markdown-it-py": "4.2.0",
+    "torch": "2.14.1"
+  }
+}

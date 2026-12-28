@@ -1,0 +1,16 @@
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+Insert license header................................(no files to check)Skipped
+Ruff linter..............................................................Passed
+Ruff formatter...........................................................Passed
+Skill routing and link integrity.....................(no files to check)Skipped
+ty...................................................(no files to check)Skipped
+Tach.................................................(no files to check)Skipped
+Tach module coverage.................................(no files to check)Skipped
+Check max lines per file.................................................Passed
+Dprint check.........................................(no files to check)Skipped
+uv-lock..............................................(no files to check)Skipped
